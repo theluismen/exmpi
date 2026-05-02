@@ -1,0 +1,6 @@
+39928127-N@zoo:~$ salloc -p jutjat -N 2 --exclusive srun -N 2 -n 2 --ntasks-per-node=1 --distribution=block:block ./mpi.out
+salloc: Granted job allocation 38736
+salloc: Nodes jutge[01-02] are ready for job
+Resultado final: 0 2 4 6 8 10 12 14 16 18 
+salloc: Relinquishing job allocation 38736
+salloc: Job allocation 38736 has been revoked.
